@@ -51,3 +51,10 @@ make down
 ```bash
 make clean
 ```
+
+## QCM
+
+Dans le QCM j'ai pas pu mettre le lien du repo annexes.
+
+Donc le voici ici :
+https://github.com/leomurail/conteneurisation-TP_J2-TP_2_annexes
