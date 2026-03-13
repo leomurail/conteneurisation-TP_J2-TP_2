@@ -6,17 +6,26 @@ Faire communiquer deux microservices via une API REST avec Docker Compose.
 ## Prérequis
 - Docker
 - Docker Compose
-- Make (optionnel, pour simplifier les commandes)
+- Make
 
 ## Architecture
 
-Le projet est composé de deux microservices :
-- `service-user` : Une API Flask qui renvoie une liste d'utilisateurs sur le port 5001.
-- `service-order` : Une API Flask qui récupère les utilisateurs depuis `service-user` et renvoie une liste de commandes sur le port 5002.
-
-## Utilisation avec le Makefile
-
-Le `Makefile` est fourni pour simplifier les commandes.
+```bash
+.
+├── Makefile : makefile pour automatiser les tâches
+├── README.md : ce fichier
+├── docker-compose.yml : docker compose file pour orchestrer les conteneurs
+├── instructions.pdf : instructions du TP
+├── service-order
+│   ├── Dockerfile : instructions pour construire l'image docker
+│   ├── app.py : microservice flask
+│   └── requirements.txt : dépendances python
+├── service-user
+│   ├── Dockerfile : instructions pour construire l'image docker
+│   ├── app.py : microservice flask
+│   └── requirements.txt : dépendances python
+└── test.sh : script pour tester la communication entre les microservices
+```
 
 ### Démarrer les services
 
